@@ -1,0 +1,26 @@
+PROYECTO: A SPECIAL DAY — VISUAL NOVEL
+
+1. Coloca tus imágenes en la carpeta assets:
+   Imágenes de la portada:
+   - chrollo-1.jpg
+   - chrollo-2.jpg
+
+   Imágenes diferentes para los diálogos:
+   - chrollo-dialogo-1.jpg
+   - chrollo-dialogo-2.jpg
+   - chrollo-dialogo-3.jpg
+
+2. Coloca tus audios en assets:
+   - fontaine-theme.mp3       (música de la portada y los diálogos)
+   - birthday-theme.mp3       (música de la escena final)
+
+3. Abre index.html en tu navegador.
+
+FUNCIONAMIENTO:
+- BEGIN inicia la primera música y abre los diálogos.
+- CONTINUAR avanza por las nueve líneas; Chrollo cambia de imagen.
+- Al terminar, CONTEMPLA TU REGALO cambia a la segunda música y revela FELIZ CUMPLEAÑOS.
+
+IMPORTANTE:
+Los archivos de imagen y música no están incluidos; debes copiar los tuyos con esos nombres exactos.
+Si quieres usar otro nombre, cambia la ruta correspondiente en index.html o style.css.

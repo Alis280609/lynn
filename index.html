@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090609">
+  <title>A Special Day — A Visual Novel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-red"></div>
+  <div class="ambient ambient-gold"></div>
+  <div class="particles" id="particles"></div>
+
+  <main class="stage">
+    <header class="topbar">
+      <a class="sigil" href="#" aria-label="Inicio">✧</a>
+      <div class="top-note">A PRIVATE LITTLE STORY <span>✦</span> EST. FOR ONE DAY</div>
+      <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false">
+        <span class="sound-dot"></span><span id="soundLabel">SOUND OFF</span>
+      </button>
+    </header>
+
+    <!-- ESCENA 1: PORTADA -->
+    <section class="hero" id="introScene" aria-label="Pantalla de inicio">
+      <div class="ornament ornament-left">✦</div>
+      <div class="ornament ornament-top">✧</div>
+      <div class="copy">
+        <p class="eyebrow"><span></span> AN UNEXPECTED INVITATION <span></span></p>
+        <p class="chapter">PROLOGUE <b>— 00</b></p>
+        <h1>A day<br><em>worth</em><br>remembering<span>.</span></h1>
+        <p class="intro">Some stories begin quietly.<br>This one was made just for you.</p>
+        <div class="rule"><span>✧</span></div>
+        <button class="begin-button" id="beginButton" type="button"><span>BEGIN THE STORY</span><b>↗</b></button>
+        <p class="small-note">TURN THE PAGE WHEN YOU ARE READY</p>
+        <div class="copy-decoration"><span>✦</span><span class="decoration-line"></span><span>✧</span></div>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-halo"></div>
+        <div class="portrait-frame">
+          <div class="frame-corner corner-tl"></div><div class="frame-corner corner-tr"></div>
+          <div class="frame-corner corner-bl"></div><div class="frame-corner corner-br"></div>
+          <div class="portrait-placeholder" id="portrait">
+            <div class="image-layer active" id="imageOne"></div>
+            <div class="image-layer" id="imageTwo"></div>
+            <div class="portrait-tint"></div><div class="portrait-shade"></div><div class="portrait-scan"></div>
+            <div class="portrait-caption"><span>THE PHANTOM</span><i>✦</i><span>NO. 00</span></div>
+          </div>
+        </div>
+        <div class="vertical-label">A STORY IN SHADOWS — VOL. I</div>
+        <div class="side-mark">✧</div><div class="side-number">XIII</div>
+      </div>
+      <div class="bottom-line"><span>HUNTER × HUNTER INSPIRED</span><span>SCROLLS ARE NOT REQUIRED <i>✦</i> JUST FOLLOW THE LIGHT</span></div>
+    </section>
+
+    
+<!-- ESCENA 2: DIALOGO DE CHROLLO -->
+<section class="dialogue-scene" id="dialogueScene" aria-label="Diálogo de Chrollo" hidden>
+  <div class="medieval-backdrop"></div>
+  <div class="dialogue-side-glow"></div>
+
+  <div class="dialogue-portrait">
+    <div class="dialogue-image active" id="dialogueImageOne"></div>
+    <div class="dialogue-image" id="dialogueImageTwo"></div>
+    <div class="dialogue-image" id="dialogueImageThree"></div>
+    <div class="portrait-bottom-shade"></div>
+    <span class="portrait-nameplate">CHROLLO LUCILFER <i>✦</i></span>
+  </div>
+
+  <div class="scene-heading">
+    <span>✧</span>
+    <p>THE PHANTOM'S WORDS</p>
+    <span>✧</span>
+    <small>A PRIVATE CELEBRATION · CHAPTER I</small>
+  </div>
+
+  <div class="dialogue-content">
+    <div class="dialogue-box">
+      <div class="speaker-name">CHROLLO</div>
+      <p id="dialogueText" aria-live="polite"></p>
+      <div class="dialogue-controls">
+        <span class="dialogue-counter" id="dialogueCounter">01 / 09</span>
+        <button class="continue-button" id="continueButton" type="button">
+          CONTINUAR <b>↗</b>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="scene-corner-mark">✦ XIII ✦</div>
+</section>
+
+<!-- ESCENA 3: LUCES Y REGALO -->
+<section class="birthday-scene" id="birthdayScene" aria-label="Felicitación de cumpleaños" hidden>
+  <div class="birthday-vignette"></div>
+  <div class="star-field" id="starField"></div>
+
+  <p class="birthday-overline">A MOMENT RESERVED FOR YOU</p>
+
+  <div class="birthday-lights" id="birthdayLights" aria-label="Feliz cumpleaños">
+    <span>F</span><span>E</span><span>L</span><span>I</span><span>Z</span>
+    <i class="word-space"></i>
+    <span>C</span><span>U</span><span>M</span><span>P</span><span>L</span><span>E</span><span>A</span><span>Ñ</span><span>O</span><span>S</span>
+  </div>
+
+  <div class="birthday-ornament">✧ ━━━━━━━━━ ✦ ━━━━━━━━━ ✧</div>
+  <p class="birthday-name">LYNN</p>
+  <p class="birthday-message">Que este nuevo capítulo esté lleno de luz.</p>
+
+  <div class="gift-section">
+    <div class="gift-image-frame">
+      <img
+        src="dibujo-lynn.png"
+        alt="Dibujo de cumpleaños para Lynn"
+        class="gift-image"
+      >
+    </div>
+
+    <p class="gift-caption">A LITTLE GIFT MADE JUST FOR YOU</p>
+
+    <a
+      class="download-button"
+      href="dibujo-lynn.png"
+      download="Un-regalo-para-Lynn.png"
+    >
+      <span>↓</span> DESCARGAR IMAGEN
+    </a>
+  </div>
+
+  <div class="birthday-seal">✦</div>
+</section>
+
+    </section>
+
+    <!-- ESCENA 3: LUCES -->
+    <section class="birthday-scene" id="birthdayScene" aria-label="Felicitación de cumpleaños" hidden>
+      <div class="birthday-vignette"></div>
+      <div class="star-field" id="starField"></div>
+      <p class="birthday-overline">A MOMENT RESERVED FOR YOU</p>
+     <div class="birthday-lights" id="birthdayLights"></div>
+      <div class="birthday-ornament">✧ ━━━━━━━━━ ✦ ━━━━━━━━━ ✧</div>
+      <p class="birthday-name">LYNN</p>
+      <p class="birthday-message">Que este nuevo capítulo esté lleno de luz.</p>
+      <div class="birthday-seal">✦</div>
+    </section>
+
+    <div class="opening-overlay" id="openingOverlay" aria-hidden="true">
+      <div class="curtain-line"></div><p>THE STORY IS ABOUT TO BEGIN</p>
+    </div>
+  </main>
+
+  <audio id="backgroundMusic" loop preload="none" src="fontaine-theme.mp3"></audio>
+  <audio id="birthdayMusic" loop preload="none" src="birthday-theme.mp3"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
